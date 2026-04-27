@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://freedesktop.org/wiki/Software/intltool"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "intltool",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "intltool"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.51.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "208f68c60da1c357b947d32cb389de2acb77a5e3397518d5acd94955030318e5"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "259d486065c26a30ac78ec10861b71fee8bbb31122e134a9d4826bec5591fed5"
+        }
+      ],
+      "purl": "pkg:rpm/intltool@0.51.0-1",
+      "type": "library",
+      "version": "0.51.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "67c74d94196b153b774ab9f89b2fa6c6ba79352407037c8c14d5aeb334e959cd"
+        }
+      ],
+      "name": "intltool-0.51.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://launchpad.net/intltool/+download/intltool-0.51.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "intltool-0.51.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://freedesktop.org/wiki/Software/intltool"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "intltool",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "intltool"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.51.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "208f68c60da1c357b947d32cb389de2acb77a5e3397518d5acd94955030318e5"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "259d486065c26a30ac78ec10861b71fee8bbb31122e134a9d4826bec5591fed5"
+        }
+      ],
+      "purl": "pkg:rpm/intltool@0.51.0-1",
+      "type": "library",
+      "version": "0.51.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,101 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:intltool:intltool:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "perl-XML-Parser"
+    ],
+    "Provides": [
+      "XML-Parser"
+    ],
+    "Requires": [
+      "perl-XML-Parser"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/intltool@0.51.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "259d486065c26a30ac78ec10861b71fee8bbb31122e134a9d4826bec5591fed5",
+  "metadata_format": 2,
+  "package_dir": "intltool",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/intltool.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "intltool-0.51.0.tar.gz",
+        "gost12": "dc90fb645b9acb1c1289dbbf57b9bc871f6b77585b63ab625fe43d17d432a4b3",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "intltool-0.51.0.tar.gz",
+        "remote_url": "https://launchpad.net/intltool/+download/intltool-0.51.0.tar.gz",
+        "sha256": "67c74d94196b153b774ab9f89b2fa6c6ba79352407037c8c14d5aeb334e959cd",
+        "size": 162286,
+        "token": "https://launchpad.net/intltool/+download/intltool-0.51.0.tar.gz",
+        "wanted": "intltool-0.51.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.51.0-1",
+    "gost12": "87e0af78bae92fe18b4eb14252a8c0c8cbc31e96195b967279a6ba81fb770071",
+    "license": "GPL-2.0-or-later",
+    "name_tag": "intltool",
+    "preprocessed_sha256": "223876e31c63ac11ab6a701610ff5dd9a65f791fcf646c7fc0d50bc84c70ae1c",
+    "release": "1",
+    "sha256": "208f68c60da1c357b947d32cb389de2acb77a5e3397518d5acd94955030318e5",
+    "summary": "Internationalization and localization tools for software",
+    "url": "https://freedesktop.org/wiki/Software/intltool",
+    "version": "0.51.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "freedesktop.org",
+      "launchpad.net"
+    ]
+  }
+}

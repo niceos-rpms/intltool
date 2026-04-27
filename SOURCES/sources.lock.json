@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "intltool-0.51.0.tar.gz",
+      "gost12": "dc90fb645b9acb1c1289dbbf57b9bc871f6b77585b63ab625fe43d17d432a4b3",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "intltool-0.51.0.tar.gz",
+      "remote_url": "https://launchpad.net/intltool/+download/intltool-0.51.0.tar.gz",
+      "sha256": "67c74d94196b153b774ab9f89b2fa6c6ba79352407037c8c14d5aeb334e959cd",
+      "size": 162286,
+      "token": "https://launchpad.net/intltool/+download/intltool-0.51.0.tar.gz",
+      "wanted": "intltool-0.51.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "intltool",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.51.0-1",
+    "name": "intltool",
+    "release": "1",
+    "version": "0.51.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "intltool.spec",
+    "gost12": "87e0af78bae92fe18b4eb14252a8c0c8cbc31e96195b967279a6ba81fb770071",
+    "preprocessed_sha256": "223876e31c63ac11ab6a701610ff5dd9a65f791fcf646c7fc0d50bc84c70ae1c",
+    "sha256": "208f68c60da1c357b947d32cb389de2acb77a5e3397518d5acd94955030318e5"
+  }
+}
